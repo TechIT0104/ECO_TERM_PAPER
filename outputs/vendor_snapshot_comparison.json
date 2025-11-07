@@ -1,0 +1,11 @@
+{
+  "baseline_snapshot": "vendor_risk_rows10000.joblib",
+  "comparison_snapshot": "vendor_risk_rows25000.joblib",
+  "vendors": 3189,
+  "delta_mean": 0.04150279128248089,
+  "delta_std": 0.1071752057117874,
+  "delta_max": 0.6179165164288123,
+  "delta_min": -0.3321886937435453,
+  "correlation": 0.7889974981531114,
+  "timestamp": "20251107_144821"
+}

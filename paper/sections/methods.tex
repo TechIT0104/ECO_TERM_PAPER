@@ -1,0 +1,18 @@
+% Methods section (inserted into main.tex)
+\subsection{Research design}
+This is an observational quantitative study using an existing dataset (`Agora.csv`) composed of marketplace listings scraped from an anonymous market. The analysis is descriptive and exploratory; we compute distributional statistics and identify vendor/category patterns.
+
+\subsection{Sampling}
+No sampling is performed: the dataset is treated as the available population of listings captured in the CSV. Where necessary we exclude malformed rows or rows lacking price information.
+
+\subsection{Data collection}
+We use the supplied `Agora.csv` file. Data cleaning included: parsing BTC prices; removing extreme malformed entries; and standardizing category labels.
+
+\subsection{Materials and tools}
+Data analysis was performed with Python (pandas, numpy, matplotlib, seaborn) in `analysis.py`. LaTeX was used to draft the paper.
+
+\subsection{Ethical considerations}
+This research uses a dataset of public marketplace listings for academic analysis. No personal identifying information beyond vendor names present in the dataset is included; any human-subject concerns should be reviewed by the project's ethical review board before submission.
+
+\subsection{Justification}
+An observational descriptive design is appropriate because the research goal is to document and characterize patterns in marketplace supply rather than to establish causal effects.

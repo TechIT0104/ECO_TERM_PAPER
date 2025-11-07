@@ -1,0 +1,74 @@
+% Auto-generated LaTeX draft for term paper
+\documentclass[12pt]{article}
+\usepackage{times}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{amsmath}
+\usepackage{natbib}
+
+\title{Online Anonymous Marketplaces: An empirical analysis of Agora listings and implications for illicit trade}
+\author{Dhruv (Auto-generated draft)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% Short abstract (update after final edits)
+This study analyzes anonymized marketplace listings from the Agora dataset to characterize product types, pricing, vendor activity, and market structure. We apply descriptive statistics and visualization to reveal supply-side patterns across categories (drugs, services, other), vendor concentration, and pricing distribution. Findings illustrate heavy-tailed price distributions, category-specific pricing, and a small share of high-volume vendors driving marketplace supply. We discuss implications for scholarship, policy, and digital crime prevention. (This draft includes data analysis outputs generated from `Agora.csv`.)
+\end{abstract}
+
+\noindent\textbf{Keywords:} darknet markets, Agora, illicit online markets, empirical analysis, pricing, vendor concentration, Bitcoin
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+% Provide background and motivation (to be expanded)
+The growth of online anonymous marketplaces has transformed the structure and visibility of illicit trade. This paper examines the Agora marketplace dataset to document product offerings, prices, and vendor behavior, and to discuss theoretical and policy implications.
+
+\section{Literature review}
+% Placeholders and structure for a comprehensive review. Fill with citations in `references.bib`.
+(Comprehensive literature review to be inserted here; includes summaries of at least 30 studies on darknet markets, online illicit economies, Bitcoin-enabled markets, and cybercrime economics.)
+
+\section{Methodology}
+\input{sections/methods.tex}
+
+\section{Data}
+We use the `Agora.csv` dataset made available in the project workspace. The dataset includes fields such as Vendor, Category, Item, Item Description, Price, Origin, Destination, Rating, and Remarks. Prices are denominated in BTC (Bitcoin).
+
+\section{Results}
+We include descriptive statistics and visualizations generated from the dataset. The tables below were produced programmatically; full code is in `analysis.py`.
+
+\input{generated_tables.tex}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/price_hist.png}
+\caption{Price distribution (BTC) — histogram generated from Agora dataset}
+\label{fig:price_hist}
+\end{figure}
+
+\section{Discussion}
+% Interpret the results, link to literature, implications. To be expanded.
+
+\subsection{Academic implications}
+
+\subsection{Policy implications}
+
+\subsection{Managerial implications}
+
+\subsection{Future scope}
+
+\section{Conclusion}
+% Summary and final reflections
+This draft demonstrates an approach to analyze anonymous marketplace listings using open data and reproducible code. Replace the literature placeholders with finalized citations and fine-tune the discussion for submission.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

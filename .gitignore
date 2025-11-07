@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Datasets - DO NOT COMMIT
+*.csv
+*.CSV
+Agora.csv
+Darknet.CSV
+elliptic_bitcoin_dataset/
+data/
+
+# Large files
+*.pdf
+*.docx
+~$*.docx
+
+# Model files (optional - these can be large)
+models/*.joblib
+models/*.pkl
+
+# Outputs (optional - can regenerate)
+outputs/alerts.db
+outputs/alerts.jsonl
+outputs/alerts_demo.db
+outputs/alerts_demo.jsonl
+
+# External repositories
+external/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+stream_in/
+
+# Keep README and structure
+!README.md
+!paper/README.md
+!outputs/README.md
